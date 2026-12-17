@@ -142,11 +142,14 @@ namespace DualWieldParryingNG::InputCode
 			KeyAlias{ "rmb", 257 },
 			KeyAlias{ "middlemousebutton", 258 },
 			KeyAlias{ "mmb", 258 },
-			KeyAlias{ "mouse3", 259 },
-			KeyAlias{ "mouse4", 260 },
-			KeyAlias{ "mouse5", 261 },
-			KeyAlias{ "mouse6", 262 },
-			KeyAlias{ "mouse7", 263 },
+			KeyAlias{ "mouse1", 256 },
+			KeyAlias{ "mouse2", 257 },
+			KeyAlias{ "mouse3", 258 },
+			KeyAlias{ "mouse4", 259 },
+			KeyAlias{ "mouse5", 260 },
+			KeyAlias{ "mouse6", 261 },
+			KeyAlias{ "mouse7", 262 },
+			KeyAlias{ "mouse8", 263 },
 			KeyAlias{ "mousewheelup", 264 },
 			KeyAlias{ "scrollwheelup", 264 },
 			KeyAlias{ "mousewheeldown", 265 },
@@ -572,15 +575,15 @@ namespace DualWieldParryingNG::InputCode
 		case 258:
 			return "Mouse Middle";
 		case 259:
-			return "Mouse Button 3";
+			return "Mouse 4";
 		case 260:
-			return "Mouse Button 4";
+			return "Mouse 5";
 		case 261:
-			return "Mouse Button 5";
+			return "Mouse 6";
 		case 262:
-			return "Mouse Button 6";
+			return "Mouse 7";
 		case 263:
-			return "Mouse Button 7";
+			return "Mouse 8";
 		case 264:
 			return "Mouse Wheel Up";
 		case 265:

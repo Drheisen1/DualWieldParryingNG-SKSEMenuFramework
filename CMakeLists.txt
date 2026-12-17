@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.21)
 
 project(
     DualWieldParryingNG
-    VERSION 1.0.1
+    VERSION 1.2.0
     LANGUAGES CXX
 )
 
@@ -29,6 +29,7 @@ set(ENABLE_SKYRIM_SE ON CACHE BOOL "Enable Skyrim SE support")
 set(ENABLE_SKYRIM_AE ON CACHE BOOL "Enable Skyrim AE support")
 set(ENABLE_SKYRIM_VR OFF CACHE BOOL "Disable Skyrim VR support for this SE/AE plugin" FORCE)
 set(SKSE_SUPPORT_XBYAK ON CACHE BOOL "Enable CommonLib trampoline support")
+set(SKSE_SUPPORT_PATCH_SAFETY OFF CACHE BOOL "No trampoline patches in this plugin")
 
 add_subdirectory("${COMMONLIBSSE_SOURCE_DIR}" CommonLibSSE EXCLUDE_FROM_ALL)
 include("${COMMONLIBSSE_SOURCE_DIR}/cmake/CommonLibSSE.cmake")

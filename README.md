@@ -1,6 +1,23 @@
-# Dual Wield Parrying NG
+# Dual Wield Parrying NG - SKSE Menu Framework Integration
 
-A version of the [Dual Wield Parrying SKSE](https://github.com/DennisSoemers/DualWieldParryingSKSE.git) that supports newer versions of the game (1.6.1130+).
+A version of the [Dual Wield Parrying SKSE](https://github.com/DennisSoemers/DualWieldParryingSKSE.git) with an in-game settings page in [SKSE Menu Framework](https://www.nexusmods.com/skyrimspecialedition/mods/120352), based on [Dual Wield Parrying NG](https://github.com/itahol/DualWieldParryingNG).
+
+One DLL supports Skyrim SE 1.5.97, AE 1.6.x (including 1.6.1170) and AE 1.7.x (1.7.99+), through Address Library. It is built against [CommonLibSSE-NG](https://github.com/alandtse/CommonLibVR/tree/ng) 20.3.0.
+
+## Key codes
+
+Key codes follow SKSE and Skyrim's own numbering ([DXScanCodes](https://ck.uesp.net/wiki/Input_Script#DXScanCodes)): keyboard 0-255, mouse 256-265, gamepad 266-281. Mouse buttons are named as Skyrim names them in `Interface/Controls/PC/Mouse.txt`:
+
+| Code | Button | INI alias |
+|------|--------|-----------|
+| 256 | Mouse Left (Mouse 1) | `lmb`, `mouse1` |
+| 257 | Mouse Right (Mouse 2) | `rmb`, `mouse2` |
+| 258 | Mouse Middle (Mouse 3) | `mmb`, `mouse3` |
+| 259 | Mouse 4 | `mouse4` |
+| 260 | Mouse 5 | `mouse5` |
+| 261-263 | Mouse 6-8 | `mouse6`-`mouse8` |
+
+These are the same codes SKSE's `Input` script and other SKSE plugins (Valhalla Combat, MCM keymaps) use, so one code means the same button everywhere.
 
 ## Requirements
 
@@ -19,7 +36,9 @@ A version of the [Dual Wield Parrying SKSE](https://github.com/DennisSoemers/Dua
 ## User Requirements
 
 - [Address Library for SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/32444)
-  - Needed for SSE/AE
+  - Needed for SE/AE; AE 1.7.x needs Address Library v12 or newer (v13 for 1.7.104)
+- [SKSE Menu Framework](https://www.nexusmods.com/skyrimspecialedition/mods/120352) (optional, for the in-game settings page)
+
 This fork targets Skyrim SE/AE only. VR support is intentionally disabled in the CMake presets.
 
 ## Register Visual Studio as a Generator
@@ -32,8 +51,8 @@ This fork targets Skyrim SE/AE only. VR support is intentionally disabled in the
 Open terminal (e.g., PowerShell) and run the following command in the root folder to build the plugin:
 
 ```
-git clone https://github.com/itahol/DualWieldParryingNG.git --recursive
-cd DualWieldParryingNG
+git clone https://github.com/Drheisen1/DualWieldParryingNG-SKSEMenuFramework.git --recursive
+cd DualWieldParryingNG-SKSEMenuFramework
 .\BuildRelease.bat
 ```
 
